@@ -32,7 +32,7 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/${{ env.GH_REPO_LC }}:${{ github.ref }}
+          tags: ghcr.io/${{ env.GH_REPO_LC }}:${{ github.ref_name }}
 
 
 
